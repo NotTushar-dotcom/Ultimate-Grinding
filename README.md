@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/NotTushar-dotcom/Ultimate-Grinding/tree/master/0009-palindrome-number) |
+| [0319-bulb-switcher](https://github.com/NotTushar-dotcom/Ultimate-Grinding/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/NotTushar-dotcom/Ultimate-Grinding/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/NotTushar-dotcom/Ultimate-Grinding/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/NotTushar-dotcom/Ultimate-Grinding/tree/master/0628-maximum-product-of-three-numbers) |
@@ -553,4 +554,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/NotTushar-dotcom/Ultimate-Grinding/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/NotTushar-dotcom/Ultimate-Grinding/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
